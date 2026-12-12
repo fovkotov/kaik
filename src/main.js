@@ -2225,6 +2225,9 @@ function bindWorkNav(programApi) {
 }
 
 if (document.documentElement.classList.contains("deck-stage")) {
+  const cover = document.querySelector("[data-deck-stage-cover]");
+  if (cover) cover.replaceWith(cover.content);
+
   document
     .querySelectorAll("[data-landing-card], [data-link-card], [data-deck-loop]")
     .forEach((el) => el.remove());

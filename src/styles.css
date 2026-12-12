@@ -872,6 +872,17 @@ html:not(.i18n-ready) [data-card] [data-i18n] {
   user-select: none;
 }
 
+@media (min-width: 901px) {
+  .deck-stage-cover:not(.is-program-open):not(.is-fly-pinned) {
+    height: calc(var(--card-w) * 4 / 3);
+    margin-top: calc(var(--card-w) * -2 / 3);
+  }
+}
+
+.deck-stage-cover .card__art {
+  object-fit: contain;
+}
+
 /* Poster is 896×1200 — size the stacked face to that box so cover fills
    without cropping or a white contain-matte. Open/fly uses --fly-h. */
 @media (min-width: 901px) {
